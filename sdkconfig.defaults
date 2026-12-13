@@ -22,3 +22,4 @@ CONFIG_TINYUSB_DESC_CDC_STRING="Nabu Casa ESP Bridge"
 # This does not have an effect unless the loglevel is actually changed from the default.
 CONFIG_LOG_MAXIMUM_LEVEL_VERBOSE=y
 CONFIG_LOG_MAXIMUM_LEVEL=5
+CONFIG_BOARD_ZG23_CTS_PIN=11
