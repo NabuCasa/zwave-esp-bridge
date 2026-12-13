@@ -512,6 +512,13 @@ void app_main(void)
 
     board_zg23_reset_gpio_init();
 
+#if CONFIG_BOARD_ZG23_CTS_PIN >= 0
+    // The Gecko bootloader uses hardware flow control and will not transmit while its
+    // CTS input is high. Hold it low rather than leaving it floating.
+    gpio_set_level(CONFIG_BOARD_ZG23_CTS_PIN, 0);
+    gpio_set_direction(CONFIG_BOARD_ZG23_CTS_PIN, GPIO_MODE_OUTPUT);
+#endif
+
     s_usb_tx_ringbuf = xRingbufferCreate(USB_TX_BUF_SIZE, RINGBUF_TYPE_BYTEBUF);
     s_trigger_bootloader = xSemaphoreCreateBinary();
 

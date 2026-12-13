@@ -12,6 +12,9 @@ menu "USB UART Bridge Example"
     config BOARD_ZG23_BTL_PIN
         int "ZG23 Bootloader pin"
         default 10
+    config BOARD_ZG23_CTS_PIN
+        int "ZG23 UART CTS pin, held low (-1 to leave unused)"
+        default -1
     config UART_RX_BUF_SIZE
         int "UART RX buffer size (Bytes)"
         default 256

@@ -29,9 +29,9 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - device: zwa2
+          - device: zbt2
             manufacturer: "Nabu Casa"
-            product: "ZWA-2"
+            product: "ZBT-2"
 
     steps:
     - name: Checkout repo
